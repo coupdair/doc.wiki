@@ -1,1 +1,1 @@
-doc as PDF
+HTML doc. in ZIP file
